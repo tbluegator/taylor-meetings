@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:20-05:00",
+ "generated": "2026-12-19T10:28-05:00",
  "meetings": [
   {
    "id": "school:DWDKES517CB4",
@@ -3594,14 +3594,126 @@
    "start": "2026-11-10T17:00:00-05:00",
    "location": "City Council Room, 224 S. Jefferson St., Perry",
    "url": "https://www.cityofperry.net/perry-city-council/meeting/city-council-meeting-20261110",
-   "documents": [],
+   "documents": [
+    {
+     "label": "Agenda Packet (Dropbox)",
+     "url": "https://www.dropbox.com/scl/fo/5nnmnwixzz9hqu7xtco6y/ALO-CMAb_gRl6Isc72-6cQo?rlkey=fnjm3mnoj72t7mtr9lv5i74au&dl=0"
+    },
+    {
+     "label": "Agenda",
+     "url": "https://www.cityofperry.net/media/1231"
+    }
+   ],
    "video_url": "https://www.youtube.com/watch?v=ujjoPdwD2uE",
-   "agenda_items": [],
-   "agenda_posted": false,
+   "agenda_items": [
+    {
+     "section": "",
+     "number": "1",
+     "text": "Call to order. Reminder to silence phones.  Opening Prayer and Pledge of Allegiance to the Flag.",
+     "topics": []
+    },
+    {
+     "section": "",
+     "number": "2",
+     "text": "Roll Call.",
+     "topics": []
+    },
+    {
+     "section": "Approval of items on consent agenda",
+     "number": "3A",
+     "text": "Approval to Read by Title Only \u2013Resolution 2026-",
+     "topics": []
+    },
+    {
+     "section": "General Business",
+     "number": "6(A)",
+     "text": "Caleb Perla with Powell & Jones CPA to address Council and Council to take any actions deemed necessary.",
+     "topics": []
+    },
+    {
+     "section": "General Business",
+     "number": "6(B)",
+     "text": "Council to discuss the Third Judicial Circuit Mutual Aid Agreement and Council to take any actions deemed necessary",
+     "topics": []
+    },
+    {
+     "section": "General Business",
+     "number": "6(C)",
+     "text": "Council to reappoint expiring members of the Planning and Zoning Board and Council to take any actions deemed necessary.",
+     "topics": []
+    },
+    {
+     "section": "General Business",
+     "number": "6(D)",
+     "text": "Resolution 2026-39 End of Year Budget Amendment A RESOLUTION OF THE CITY COUNCIL AMENDING THE BUDGET OF THE CITY OF PERRY, FLORIDA, FOR THE FISCAL YEAR OCTOBER 1, 2025, THROUGH SEPTEMBER 30, 2026.",
+     "topics": []
+    },
+    {
+     "section": "General Business",
+     "number": "6(E)",
+     "text": "Council to discuss Senior Center and Council to take any actions deemed necessary.",
+     "topics": []
+    },
+    {
+     "section": "General Business",
+     "number": "6(F)",
+     "text": "Council to discuss Loughridge and City Park fence and Council to take any actions deemed necessary.",
+     "topics": []
+    },
+    {
+     "section": "General Business",
+     "number": "6(G)",
+     "text": "Council to appoint (1) citizen to serve on Planning and Zoning Board of Trustees and council to take any actions deemed necessary.",
+     "topics": []
+    },
+    {
+     "section": "General Business",
+     "number": "6(H)",
+     "text": "Council to appoint (1) citizen to serve on Perry Fire Pension Board of Trustees and council to take any actions deemed necessary.",
+     "topics": []
+    },
+    {
+     "section": "General Business",
+     "number": "6(I)",
+     "text": "Council to appoint (5) citizen to the Citizens Advisory Task Force and council to take any actions deemed necessary.",
+     "topics": []
+    },
+    {
+     "section": "General Business",
+     "number": "6(J)",
+     "text": "Approval of Minutes: October 27, 2026, Regular Session.",
+     "topics": []
+    },
+    {
+     "section": "",
+     "number": "7",
+     "text": "City Manager Report.",
+     "topics": []
+    },
+    {
+     "section": "",
+     "number": "8",
+     "text": "City Attorney Report.",
+     "topics": []
+    },
+    {
+     "section": "",
+     "number": "9",
+     "text": "City Council Requests.",
+     "topics": []
+    },
+    {
+     "section": "",
+     "number": "10",
+     "text": "Adjournment.",
+     "topics": []
+    }
+   ],
+   "agenda_posted": true,
    "note": "",
    "topics": [],
    "first_seen": "2026-10-02T00:21-04:00",
-   "agenda_first_seen": ""
+   "agenda_first_seen": "2026-12-19T10:28-05:00"
   },
   {
    "id": "bocc:217",
