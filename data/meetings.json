@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:17-05:00",
+ "generated": "2026-12-21T14:49-05:00",
  "meetings": [
   {
    "id": "school:DWDKES517CB4",
@@ -4241,6 +4241,24 @@
    "note": "",
    "topics": [],
    "first_seen": "2026-10-21T11:18-04:00",
+   "agenda_first_seen": ""
+  },
+  {
+   "id": "bocc:218",
+   "source": "bocc",
+   "body": "Board of County Commissioners",
+   "body_short": "BOCC",
+   "title": "Special Workshop",
+   "start": "2027-01-12T17:00:00-05:00",
+   "location": "Taylor County Administrative Complex, 201 E. Green St., Perry",
+   "url": "https://taylorcofl.portal.civicclerk.com/event/218/files",
+   "documents": [],
+   "video_url": "",
+   "agenda_items": [],
+   "agenda_posted": false,
+   "note": "",
+   "topics": [],
+   "first_seen": "2026-12-21T14:49-05:00",
    "agenda_first_seen": ""
   },
   {

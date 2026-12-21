@@ -1,37 +1,32 @@
 {
- "generated": "2026-12-20T20:17-05:00",
+ "generated": "2026-12-21T14:49-05:00",
  "sources": {
   "bocc": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='taylorcofl.api.civicclerk.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-20T20:17-05:00",
-   "last_ok": "2026-12-20T15:06-05:00"
+   "ok": true,
+   "count": 10,
+   "checked": "2026-12-21T14:49-05:00",
+   "last_ok": "2026-12-21T14:49-05:00"
   },
   "perry": {
    "ok": true,
    "count": 9,
-   "checked": "2026-12-20T20:17-05:00",
-   "last_ok": "2026-12-20T20:17-05:00"
+   "checked": "2026-12-21T14:49-05:00",
+   "last_ok": "2026-12-21T14:49-05:00"
   },
   "school": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 2 (char 1)",
-   "checked": "2026-12-20T20:17-05:00",
+   "checked": "2026-12-21T14:49-05:00",
    "last_ok": "2026-11-14T11:37-05:00"
   },
   "tcda": {
    "ok": true,
    "count": 4,
-   "checked": "2026-12-20T20:17-05:00",
-   "last_ok": "2026-12-20T20:17-05:00"
+   "checked": "2026-12-21T14:49-05:00",
+   "last_ok": "2026-12-21T14:49-05:00"
   }
  },
  "problems": [
-  {
-   "level": "error",
-   "source": "bocc",
-   "message": "Board of County Commissioners: could not fetch (ReadTimeout: HTTPSConnectionPool(host='taylorcofl.api.civicclerk.com', port=443): Read timed out. (read timeout=30)). Showing the last data we had."
-  },
   {
    "level": "error",
    "source": "perry",
