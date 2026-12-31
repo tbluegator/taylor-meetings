@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:41-05:00",
+ "generated": "2026-12-30T21:45-05:00",
  "meetings": [
   {
    "id": "school:DWDKES517CB4",
@@ -4234,14 +4234,148 @@
    "start": "2027-01-04T18:00:00-05:00",
    "location": "Taylor County Administrative Complex, 201 E. Green St., Perry",
    "url": "https://taylorcofl.portal.civicclerk.com/event/150/files",
-   "documents": [],
+   "documents": [
+    {
+     "label": "Agenda",
+     "url": "https://taylorcofl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=683,plainText=false)"
+    },
+    {
+     "label": "Agenda Packet",
+     "url": "https://taylorcofl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=684,plainText=false)"
+    }
+   ],
    "video_url": "",
-   "agenda_items": [],
-   "agenda_posted": false,
+   "agenda_items": [
+    {
+     "section": "AGENDA",
+     "number": "1",
+     "text": "Prayer",
+     "topics": []
+    },
+    {
+     "section": "AGENDA",
+     "number": "2",
+     "text": "Pledge of Allegiance",
+     "topics": []
+    },
+    {
+     "section": "AGENDA",
+     "number": "3",
+     "text": "Approval of Agenda",
+     "topics": []
+    },
+    {
+     "section": "CONSENT ITEMS",
+     "number": "4",
+     "text": "EXAMINATION AND APPROVAL OF INVOICES.",
+     "topics": []
+    },
+    {
+     "section": "CONSENT ITEMS",
+     "number": "5",
+     "text": "APPROVAL OF MINUTES NOVEMBER 10, 2026, NOVEMBER 17, 2026, DECEMBER 7, 2026.",
+     "topics": []
+    },
+    {
+     "section": "CONSENT ITEMS",
+     "number": "6",
+     "text": "THE BOARD TO APPROVE CHANGE ORDERS TO THE CONTRACTS FOR DEMOLITION AND NEW CONSTRUCTION WORK THROUGH THE SHIP PROGRAM, AS AGENDAED BY JAMI EVANS, GRANTS COORDINATOR.",
+     "topics": []
+    },
+    {
+     "section": "CONSENT ITEMS",
+     "number": "7",
+     "text": "THE BOARD TO CONSIDER APPROVAL OF THE PERRY-TAYLOR COUNTY CHAMBER OF COMMERCE, INC., CYE 2025 FINANCIAL STATEMENTS AND INDEPENDENT AUDITOR'S REPORT (FY2027 FUNDS RELEASED DECEMBER 22ND AS APPROVED BY THE CLERK OF COURT), AS AGENDAED BY DANNIELLE WELCH, COUNTY FINANCE DIRECTOR.",
+     "topics": []
+    },
+    {
+     "section": "CONSENT ITEMS",
+     "number": "8",
+     "text": "THE BOARD TO APPROVE UPDATES TO THE TAYLOR COUNTY COLD WEATHER WARMING CENTER GUIDELINES, AS AGENDAED BY DR. DANNY GLOVER, EMERGENCY MANAGEMENT DIRECTOR.",
+     "topics": []
+    },
+    {
+     "section": "CONSENT ITEMS",
+     "number": "9",
+     "text": "THE BOARD TO REVIEW AND APPROVE CHANGE ORDER 1 TO THE SOUTHSIDE PARK PICKLEBALL COURT CONSTRUCTION CONTRACT WITH LIVE OAK MANAGEMENT GROUP (LOMG) IN THE AMOUNT OF $9,000 TO INCLUDE COURT SPORTS LIGHTING IN THE SCOPE OF WORK, AS AGENDAED BY MELODY COX, GRANTS WRITER.",
+     "topics": []
+    },
+    {
+     "section": "CONSENT ITEMS",
+     "number": "10",
+     "text": "THE BOARD TO REVIEW AND APPROVE THE THIRD AMENDMENT TO CONTRACT WITH ACCENTURE INFRASTRUCTURE AND CAPITAL PROJECTS, LLC FOR THE CONTINUED ADMINISTRATION OF THE SHIP PROGRAM FY 24/25 AND SHIP HHRP HURRICANES HELENE AND IDALIA, AS AGENDAED BY MELODY COX, GRANTS WRITER.",
+     "topics": []
+    },
+    {
+     "section": "CONSENT ITEMS",
+     "number": "11",
+     "text": "THE BOARD TO CONSIDER APPROVAL AND AUTHORIZE THE CHAIR\u2019S SIGNATURE ON THE 51% LETTER FOR THE FY 2025 EDWARD BYRNE MEMORIAL JUSTICE ASSISTANCE GRANT COUNTYWIDE (JAG-C) PROGRAM, AGENDAED BY STACEY WALKER, FINANCE MANAGER, TAYLOR COUNTY SHERIFF\u2019S OFFICE.",
+     "topics": []
+    },
+    {
+     "section": "PUBLIC REQUESTS",
+     "number": "12",
+     "text": "THE BOARD TO CONSIDER PERRY TO GULF PADDLING TRAILER AND \"MEET ME AT SPRING CREEK\" EVENT ENDORSEMENT, AS REQUESTED BY ANDY JACKSON.",
+     "topics": []
+    },
+    {
+     "section": "GENERAL BUSINESS",
+     "number": "13",
+     "text": "THE BOARD TO CONSIDER TASKING THE COUNTY ATTORNEY TO DRAFT A PROCLAMATION CELEBRATING 90 YEARS OF LIFE, LEADERSHIP, EDUCATION AND COMMUNITY SERVICE OF MRS. FLORA G. WOODFAULK, AS AGENDAED BY COMMISSIONER DEMPS.",
+     "topics": []
+    },
+    {
+     "section": "GENERAL BUSINESS",
+     "number": "14",
+     "text": "THE BOARD TO CONSIDER TASKING THE COUNTY ATTORNEY TO DRAFT A PROCLAMATION IN ORDER TO RECOGNIZE THE SERVICE OF THE FLORIDA STATE GUARD TO TAYLOR COUNTY, AS AGENDAED BY COMMISSIONER NEWMAN.",
+     "topics": []
+    },
+    {
+     "section": "GENERAL BUSINESS",
+     "number": "15",
+     "text": "THE BOARD TO RECEIVE THE TURNER ROAD FLOODING EVALUATION \u2013 PRESENTATION BY SUWANNEE RIVER WATER MANAGEMENT DISTRICT (SRWMD) AND TAYLOR ENGINEERING, INC.",
+     "topics": [
+      "Fenholloway & water"
+     ]
+    },
+    {
+     "section": "COUNTY STAFF ITEMS",
+     "number": "16",
+     "text": "THE BOARD TO APPROVE CONTRACT WITH OLD WORLD CRAFTSMAN IN THE AMOUNT OF $1,453,715 FOR THE DOCTORS' MEMORIAL HOSPITAL ROOFING RETROFIT, HARDENING, AND REPAIR PROJECT, WHICH IS FULLY FUNDED WITH A FLORIDA COMMERCE COMMUNITY DEVELOPMENT BLOCK GRANT (CDBG) MIT GRANT, AS AGENDAED BY MELODY COX, GRANTS WRITER.",
+     "topics": []
+    },
+    {
+     "section": "COUNTY STAFF ITEMS",
+     "number": "17",
+     "text": "THE BOARD TO APPROVE CONTRACT BETWEEN TAYLOR COUNTY BOARD OF COUNTY COMMISSIONERS AND LIVE OAK MANAGEMENT GROUP (LOMG) IN THE AMOUNT OF $197,000 FOR TAYLOR COUNTY HORSEMEN'S ARENA IMPROVEMENTS AND PARK DEVELOPMENT PROJECT, AS AGENDAED BY MELODY COX, GRANTS WRITER.",
+     "topics": []
+    },
+    {
+     "section": "COUNTY ATTORNEY ITEMS",
+     "number": "18",
+     "text": "THE BOARD TO CONSIDER APPROVAL OF COUNTY ADMINISTRATOR CONTRACT.",
+     "topics": []
+    },
+    {
+     "section": "COUNTY ADMINISTRATOR ITEMS",
+     "number": "19",
+     "text": "THE BOARD TO CONSIDER APPROVAL OF FDOT FY 2031 CALL FOR PROJECTS (SCOP / SCRAP / CIGP) \u2013 OF PROJECT PRIORITY RANKING AND TASK WORK ORDER WITH NORTH FLORIDA PROFESSIONAL SERVICES, INC. (NFPS), AS AGENDAED BY THE COUNTY ADMINISTRATOR.",
+     "topics": []
+    },
+    {
+     "section": "COUNTY ADMINISTRATOR ITEMS",
+     "number": "20",
+     "text": "THE BOARD TO FURTHER DISCUSS PORTABLE RESTROOMS AT HODGES PARK, AS AGENDAED BY THE COUNTY ADMINISTRATOR.",
+     "topics": []
+    }
+   ],
+   "agenda_posted": true,
    "note": "",
-   "topics": [],
+   "topics": [
+    "Fenholloway & water"
+   ],
    "first_seen": "2026-10-21T11:18-04:00",
-   "agenda_first_seen": ""
+   "agenda_first_seen": "2026-12-30T21:45-05:00"
   },
   {
    "id": "bocc:218",
